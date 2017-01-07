@@ -6,7 +6,7 @@ Consiste em um programa que ao ser executado recebe como entrada o caminho absol
 * count distinct [propriedade] - escreve no console o total de valores distintos da propriedade (coluna) enviada
 * filter [propriedade] [valor] - escreve no console a linha de cabeçalho e todas as linhas em que a propriedade enviada possua o valor enviado
 
-É possível ver a execução através do executável consultaCSV.jar no repositório principal ou executando a classe principal LeiaCSV.java no package com.involves.mayza.app.
+É possível ver a execução através do executável consultaCSV.jar no repositório principal ou executando a classe principal LeiaCSV.java no package com.involves.mayza.app.  Já os testes basta executar as classes BuscadorTest e UtilsTest no package com.involves.mayza.teste com JUnit4.
 
 O programa pode tratar qualquer csv que tenha como primeira linha as propriedades e nas linhas restantes os valores respectivos às propriedades tendo como separador a vírgula.
 
